@@ -73,7 +73,7 @@ cd;
 apt install python2 -y;
 mkdir HACKING-PCH;
 cd HACKING-PCH;
-git clone https://github.com/UltimateHackers/ReconDog
+git clone https://www.instagram.com/whou_fer?igsh=MWNvbWtocHlpOGltaw==
 cd ReconDog;
 chmod +x *;
 python2 dog.py;;
